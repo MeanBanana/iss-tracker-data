@@ -1,5 +1,19 @@
 {
   "schema": 1,
-  "updated": "2026-11-02T15:59:48Z",
-  "events": []
+  "updated": "2026-12-24T08:54:30Z",
+  "events": [
+    {
+      "id": "ariss-sstv-36",
+      "title": "Holidays 2026",
+      "startDate": "2026-12-31",
+      "startTime": null,
+      "endDate": "2027-01-07",
+      "endTime": null,
+      "frequencyHz": 437550000,
+      "mode": "Robot 36",
+      "pattern": "36 s on, 2 min off",
+      "status": "scheduled",
+      "url": "https://www.ariss.org/upcoming-sstv-events.html"
+    }
+  ]
 }
