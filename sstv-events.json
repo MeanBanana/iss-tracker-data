@@ -1,14 +1,14 @@
 {
   "schema": 1,
-  "updated": "2026-12-24T08:54:30Z",
+  "updated": "2026-12-31T01:04:24Z",
   "events": [
     {
       "id": "ariss-sstv-36",
       "title": "Holidays 2026",
       "startDate": "2026-12-31",
-      "startTime": null,
-      "endDate": "2027-01-07",
-      "endTime": null,
+      "startTime": "09:45",
+      "endDate": "2027-01-08",
+      "endTime": "16:30",
       "frequencyHz": 437550000,
       "mode": "Robot 36",
       "pattern": "36 s on, 2 min off",
